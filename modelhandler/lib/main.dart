@@ -1,8 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:modelhandler/screen/login_screen.dart';
-import 'package:modelhandler/screen/product_screen.dart';
-import 'package:modelhandler/screen/student_screen.dart';
-import 'package:modelhandler/screen/users_screen.dart';
+import 'package:modelhandler/screen/chat_page.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 void main() async{
@@ -40,7 +37,7 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const LoginPage(),
+      home: const ChatPage(username: 'JK',),
     );
   }
 }
